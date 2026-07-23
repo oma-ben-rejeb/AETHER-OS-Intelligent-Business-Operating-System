@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "Aether Administrator",
+      "email": "admin@aether.demo",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "u_manager",
+      "name": "Maya Laurent",
+      "email": "manager@aether.demo",
+      "password": "manager123",
+      "role": "manager"
+    }
+  ],
+  "projects": [
+    {
+      "id": "pr1",
+      "name": "Global Expansion",
+      "owner": "Maya Laurent",
+      "progress": 72,
+      "status": "On track",
+      "budget": 480000,
+      "risk": "Low"
+    },
+    {
+      "id": "pr2",
+      "name": "Nova Product Launch",
+      "owner": "Omar Ben Salem",
+      "progress": 48,
+      "status": "At risk",
+      "budget": 320000,
+      "risk": "Medium"
+    },
+    {
+      "id": "pr3",
+      "name": "Customer Intelligence",
+      "owner": "Lina Moreau",
+      "progress": 88,
+      "status": "On track",
+      "budget": 210000,
+      "risk": "Low"
+    },
+    {
+      "id": "pr4",
+      "name": "Automation Program",
+      "owner": "Adam Martin",
+      "progress": 61,
+      "status": "Review",
+      "budget": 390000,
+      "risk": "Medium"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "title": "Revenue forecast updated",
+      "time": "4 min ago",
+      "type": "ai"
+    },
+    {
+      "id": "n2",
+      "title": "Project Nova entered review",
+      "time": "18 min ago",
+      "type": "project"
+    },
+    {
+      "id": "n3",
+      "title": "3 new enterprise leads",
+      "time": "42 min ago",
+      "type": "sales"
+    }
+  ],
+  "metrics": {
+    "revenue": 1284000,
+    "growth": 18.7,
+    "customers": 8420,
+    "conversion": 4.8,
+    "aiSavings": 284000
+  }
+}
